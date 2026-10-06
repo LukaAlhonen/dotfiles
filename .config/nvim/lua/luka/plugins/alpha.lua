@@ -37,12 +37,12 @@ return {
 		end
 		-- Set menu
 		dashboard.section.buttons.val = {
-			icon_button("e", "􀈸 ", "New File", "<cmd>ene<CR>"),
-			icon_button("SPC ee", "􀈖 ", "File explorer", "<cmd>NvimTreeToggle<CR>"),
-			icon_button("SPC ff", "􀕹 ", "Find File", "<cmd>Telescope find_files<CR>"),
-			icon_button("SPC fs", "􀊫 ", "Find Word", "<cmd>Telescope live_grep<CR>"),
-			icon_button("SPC wr", "􀅉 ", "Restore Session", "<cmd>SessionRestore<CR>"),
-			icon_button("q", "􀀳 ", "Quit NVIM", "<cmd>qa<CR>"),
+			icon_button("e", "", "New File", "<cmd>ene<CR>"),
+			icon_button("SPC ee", "", "File explorer", "<cmd>NvimTreeToggle<CR>"),
+			icon_button("SPC ff", "󰱼", "Find File", "<cmd>Telescope find_files<CR>"),
+			icon_button("SPC fs", "", "Find Word", "<cmd>Telescope live_grep<CR>"),
+			icon_button("SPC wr", "", "Restore Session", "<cmd>SessionRestore<CR>"),
+			icon_button("q", "", "Quit NVIM", "<cmd>qa<CR>"),
 		}
 
 		-- Send config to alpha

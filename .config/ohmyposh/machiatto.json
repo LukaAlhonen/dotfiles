@@ -73,8 +73,8 @@
           "background": "p:surface0",
           "foreground_templates": ["{{ if .Root }}p:root-fg{{ end }}"],
           "background_templates": ["{{ if .Root }}p:root-bg{{ end }}"],
-          "template": "􀣺 ",
-          "properties": {
+          "template": "",
+          "options": {
             "windows": "\ue70f"
           }
         },
@@ -84,7 +84,7 @@
           "powerline_symbol": "\ue0b8",
           "foreground": "p:surface0",
           "background": "p:maroon",
-          "template": " 􀉪  {{ .UserName }} "
+          "template": "  {{ .UserName }} "
         },
         {
           "type": "path",
@@ -92,8 +92,8 @@
           "powerline_symbol": "\ue0b4",
           "background": "p:surface0",
           "foreground": "p:path",
-          "template": " 􀈖  {{ .Path }} ",
-          "properties": {
+          "template": "  {{ .Path }} ",
+          "options": {
             "home_icon": "~",
             "folder_icon": "..",
             "style": "agnoster_short"
@@ -105,7 +105,11 @@
           "powerline_symbol": "\ue0b4",
           "foreground": "p:surface0",
           "background": "p:blue",
-          "template": " 􀐟  {{ if .Containers }}{{ .Containers }}{{ else }}0{{ end }} "
+          "template": "  {{ len .Containers }} ",
+          "fallback_template": "  0 ",
+          "options": {
+            "display_mode": "environment"
+          }
         },
         {
           "type": "git",
@@ -159,7 +163,7 @@
           "foreground": "p:surface0",
           "background": "p:python",
           "template": " \ue73c {{ if not .Error }}{{ if .Venv }}venv/{{ end }}{{ .Full }}{{ end }} ",
-          "properties": {
+          "options": {
             "display_default": false,
             "display_mode": "context"
           }
@@ -180,7 +184,7 @@
           "background": "p:surface0",
           "background_templates": ["{{ if .Code }}p:false{{ end }}"],
           "template": " \udb81\udd1f {{ .FormattedMs }} ",
-          "properties": {
+          "options": {
             "threshold": 500,
             "style": "austin"
           }
@@ -196,7 +200,6 @@
           "type": "text",
           "style": "plain",
           "foreground": "p:os-bg",
-          "style": "plain",
           "template": "\u2570"
         },
         {
@@ -205,7 +208,7 @@
           "foreground": "p:text",
           "foreground_templates": ["{{ if gt .Code 0 }}p:false{{ end }}"],
           "template": "\u276f ",
-          "properties": {
+          "options": {
             "always_enabled": true
           }
         }

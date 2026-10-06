@@ -29,8 +29,8 @@ default_window_id_style="digital"
 default_pane_id_style="hsquare"
 default_zoom_id_style="dsquare"
 
-default_terminal_icon="􀩼 "
-default_active_terminal_icon="􀪏 "
+default_terminal_icon=""
+default_active_terminal_icon=""
 
 window_id_style="$(echo "$TMUX_VARS" | grep '@tmux-theme_window_id_style' | cut -d" " -f2)"
 pane_id_style="$(echo "$TMUX_VARS" | grep '@tmux-theme_pane_id_style' | cut -d" " -f2)"
@@ -52,7 +52,7 @@ git_status="#($SCRIPTS_PATH/git-status.sh #{pane_current_path})"
 wb_git_status="#($SCRIPTS_PATH/wb-git-status.sh #{pane_current_path} &)"
 current_path="#($SCRIPTS_PATH/path-widget.sh #{pane_current_path})"
 end_segment="#[fg=${THEME[magenta]},bg=${THEME[surface0]}]#{?#{==:#{window_index},#{last_window_index}}, 󱐋,}#[fg=${THEME[surface0]},bg=${THEME[background]}]#{?#{==:#{window_index},#{last_window_index}},,}"
-status_start="#[bg=${THEME[background]}]#{?client_prefix,#[fg=${THEME[bred]}],#[fg=${THEME[bwhite]}]}#[fg=${THEME[surface0]}]#{?client_prefix,#[bg=${THEME[bred]}] 􁹜  ,#[bg=${THEME[bwhite]}] 􁹛  }#[bg=${THEME[surface0]}]#{?client_prefix,#[fg=${THEME[bred]}],#[fg=${THEME[bwhite]}]}"
+status_start="#[bg=${THEME[background]}]#{?client_prefix,#[fg=${THEME[bred]}],#[fg=${THEME[bwhite]}]}#[fg=${THEME[surface0]}]#{?client_prefix,#[bg=${THEME[bred]}] 󱨇 ,#[bg=${THEME[bwhite]}] 󱨈 }#[bg=${THEME[surface0]}]#{?client_prefix,#[fg=${THEME[bred]}],#[fg=${THEME[bwhite]}]}"
 status_end="#[fg=${THEME[surface0]},bg=${THEME[background]}] #[fg=${THEME[surface0]},bg=${THEME[background]}]#[fg=${THEME[magenta]},bg=${THEME[surface0]}]󱐋"
 
 #+--- Bars LEFT ---+
@@ -61,9 +61,9 @@ tmux set -g status-left "$RESET$status_start#{#[fg=${THEME[bred]}] }$RESET#[bg=$
 
 #+--- Windows ---+
 # Focus
-tmux set -g window-status-current-format "$RESET#[fg=${THEME[surface0]},bg=${THEME[blue]}]#[fg=${THEME[blue],bg=${THEME[surface0]}}]#[fg=${THEME[surface0]},bg=${THEME[blue]}]#{?#{==:#{pane_current_command},nvim}, 􀉀  , $active_terminal_icon $window_space}#[fg=${THEME[surface0]},bold,nodim]$window_number#W#[nobold]#{?window_zoomed_flag,$zoom_number,$custom_pane}#[fg=${THEME[blue]},bg=${THEME[surface0]}]$end_segment"
+tmux set -g window-status-current-format "$RESET#[fg=${THEME[surface0]},bg=${THEME[blue]}]#[fg=${THEME[blue],bg=${THEME[surface0]}}]#[fg=${THEME[surface0]},bg=${THEME[blue]}]#{?#{==:#{pane_current_command},nvim},  , $active_terminal_icon $window_space}#[fg=${THEME[surface0]},bold,nodim]$window_number#W#[nobold]#{?window_zoomed_flag,$zoom_number,$custom_pane}#[fg=${THEME[blue]},bg=${THEME[surface0]}]$end_segment"
 # Unfocused
-tmux set -g window-status-format "$RESET#[fg=${THEME[blue]},bg=${THEME[surface0]}]#{?#{==:#{pane_current_command},nvim},  􀈿  ,  $terminal_icon $window_space}$window_number#W#[bold,nodim]#{?window_zoomed_flag,$zoom_number,$custom_pane} #[fg=${THEME[surface0]},bg=${THEME[background]}]$end_segment"
+tmux set -g window-status-format "$RESET#[fg=${THEME[blue]},bg=${THEME[surface0]}]#{?#{==:#{pane_current_command},nvim},   ,  $terminal_icon $window_space}$window_number#W#[bold,nodim]#{?window_zoomed_flag,$zoom_number,$custom_pane} #[fg=${THEME[surface0]},bg=${THEME[background]}]$end_segment"
 
 #+--- Bars RIGHT ---+
 tmux set -g status-right "$git_status$current_path"

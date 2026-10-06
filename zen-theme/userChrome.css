@@ -27,6 +27,7 @@
     --zen-navigator-toolbox-background: #1e2030 !important;
     --toolbar-text-color: #ed8796 !important;
     --zen-sidebar-themed-icon-fill: #8aadf4 !important;
+    --tab-text-color-selected: #f0c6c6 !important;
   }
 
   #permissions-granted-icon {
@@ -144,5 +145,15 @@
   }
   .zen-current-workspace-indicator-name {
     color: #b7bdf8 !important;
+  }
+  image.toolbarbutton-icon {
+    color: #ed8796 !important;
+  }
+  label.toolbarbutton-text {
+    color: #cad3f5 !important;
+  }
+  zen-workspace-icons#zen-workspaces-button {
+    background: rgb(36, 39, 58) !important;
+    border-radius: 10px !important;
   }
 }
