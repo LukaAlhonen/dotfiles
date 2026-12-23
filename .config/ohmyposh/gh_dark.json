@@ -1,0 +1,205 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JanDeDobbeleer/oh-my-posh/main/themes/schema.json",
+  "version": 2,
+  "final_space": false,
+  "shell_integration": true,
+  "console_title_template": "{{ .Shell }} in {{ .PWD }}",
+  "palette": {
+    "background": "#0d1117",
+    "dgray": "#484F58",
+    "gray": "#6e7681",
+    "bgray": "#b1bac4",
+    "foreground": "#c9d1d9",
+    "white": "#ffffff",
+    "borange": "#EC8E2C",
+    "orange": "#fdac54",
+    "yellow": "#d29922",
+    "byellow": "#e3b341",
+    "red": "#ED8796",
+    "maroon": "#EE99A0",
+    "red2": "#d16983",
+    "blue": "#58a6ff",
+    "bblue": "#79c0ff",
+    "magenta": "#bc8cff",
+    "bmagenta": "#d2a8ff",
+    "green": "#39c5cf",
+    "bgreen": "#56d4dd",
+    "teal": "#98e6ff",
+    "blue2": "#0A84FF",
+    "base": "#24273A",
+    "mantle": "#1E2030",
+    "crust": "#181926",
+    "bblack": "#2A2F41",
+    "true": "p:green",
+    "false": "p:red",
+    "time": "p:bgray",
+    "os-fg": "p:white",
+    "os-bg": "p:bblack",
+    "session-fg": "p:background",
+    "session-bg": "p:blue",
+    "root-fg": "p:base",
+    "root-bg": "p:yellow",
+    "path": "p:bblue",
+    "git": "p:foreground",
+    "docker": "p:bblue",
+    "lua": "p:blue2",
+    "python": "p:byellow",
+    "rust": "p:red2",
+    "swift": "p:orange"
+  },
+  "transient_prompt": {
+    "foreground": "p:transient",
+    "template": "{{ now | date \"15:04:05\" }} {{ if gt .Code 0 }}<p:false>\u276f</>{{ else }}<p:true>\u276f</>{{ end }} "
+  },
+  "blocks": [
+    {
+      "type": "prompt",
+      "alignment": "left",
+      "newline": false,
+      "segments": [
+        {
+          "type": "text",
+          "style": "plain",
+          "template": "\u256d\u2500",
+          "foreground": "p:os-bg"
+        },
+        {
+          "type": "os",
+          "style": "diamond",
+          "leading_diamond": "\ue0b6",
+          "foreground": "p:os-fg",
+          "background": "p:os-bg",
+          "foreground_templates": ["{{ if .Root }}p:root-fg{{ end }}"],
+          "background_templates": ["{{ if .Root }}p:root-bg{{ end }}"],
+          "template": "􀣺 ",
+          "properties": {
+            "windows": "\ue70f"
+          }
+        },
+        {
+          "type": "session",
+          "style": "powerline",
+          "powerline_symbol": "\ue0b8",
+          "foreground": "p:session-fg",
+          "background": "p:session-bg",
+          "template": " 􀉪  {{ .UserName }} "
+        },
+        {
+          "type": "path",
+          "style": "powerline",
+          "powerline_symbol": "\ue0b4",
+          "background": "p:bblack",
+          "foreground": "p:path",
+          "template": " 􀈖  {{ .Path }} ",
+          "properties": {
+            "home_icon": "~",
+            "folder_icon": "..",
+            "style": "agnoster_short"
+          }
+        },
+        {
+          "type": "git",
+          "style": "powerline",
+          "powerline_symbol": "\ue0b4",
+          "background": "p:green",
+          "foreground": "p:background",
+          "template": " {{ .HEAD }} ",
+          "background_templates": [
+            "{{ if gt .Ahead 0 }}p:red{{ end }}",
+            "{{ if gt .Behind 0 }}p:bred{{ end }}",
+            "{{ if or (.Working.Changed) (.Staging.Changed) }}p:borange{{ end }}"
+          ],
+          "properties": {
+            "fetch_status": true,
+            "source": "cli",
+            "branch_icon": " ",
+            "cherry_pick_icon": "\ue29b ",
+            "commit_icon": "\uf417 ",
+            "fetch_stash_count": false,
+            "fetch_upstream_icon": false,
+            "merge_icon": "\ue727 ",
+            "no_commits_icon": "\uf0c3 ",
+            "rebase_icon": "\ue728 ",
+            "revert_icon": "\uf0e2 ",
+            "tag_icon": "\uf412 "
+          }
+        },
+        {
+          "type": "swift",
+          "style": "powerline",
+          "powerline_symbol": "\ue0b4",
+          "foreground": "p:swift",
+          "background": "p:bblack",
+          "display_mode": "always",
+          "home_enabled": true,
+          "template": " 􀫊  {{ .Full }} "
+        },
+        {
+          "type": "lua",
+          "style": "powerline",
+          "powerline_symbol": "\ue0b4",
+          "foreground": "p:lua",
+          "background": "p:bblack",
+          "template": " \ue620 {{ if not .Error }}{{ .Full }}{{ end }} "
+        },
+        {
+          "type": "python",
+          "style": "powerline",
+          "powerline_symbol": "\ue0b4",
+          "foreground": "p:python",
+          "background": "p:bblack",
+          "template": " \ue73c {{ if not .Error }}{{ if .Venv }}venv/{{ end }}{{ .Full }}{{ end }} ",
+          "properties": {
+            "display_default": false,
+            "display_mode": "context"
+          }
+        },
+        {
+          "type": "rust",
+          "style": "powerline",
+          "powerline_symbol": "\ue0b4",
+          "foreground": "p:rust",
+          "background": "p:bblack",
+          "template": " \ue7a8 {{ if not .Error }}{{ .Full }}{{ end }} "
+        },
+        {
+          "type": "executiontime",
+          "style": "powerline",
+          "powerline_symbol": "\ue0b4",
+          "foreground": "p:background",
+          "background": "p:true",
+          "background_templates": ["{{ if .Code }}p:false{{ end }}"],
+          "template": " \udb81\udd1f {{ .FormattedMs }} ",
+          "properties": {
+            "threshold": 500,
+            "style": "austin"
+          }
+        }
+      ]
+    },
+    {
+      "type": "prompt",
+      "alignment": "left",
+      "newline": true,
+      "segments": [
+        {
+          "type": "text",
+          "style": "plain",
+          "foreground": "p:os-bg",
+          "style": "plain",
+          "template": "\u2570"
+        },
+        {
+          "type": "status",
+          "style": "plain",
+          "foreground": "p:foreground",
+          "foreground_templates": ["{{ if gt .Code 0 }}p:false{{ end }}"],
+          "template": "\u276f ",
+          "properties": {
+            "always_enabled": true
+          }
+        }
+      ]
+    }
+  ]
+}

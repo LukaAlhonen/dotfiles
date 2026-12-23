@@ -11,13 +11,13 @@ return {
 				{
 					filetype = "NvimTree",
 					text = "􀈖  File Explorer",
-					highlight = "Directory",
+					highlight = "FileExplorerHighlight",
 					separator = false, -- use a "true" to enable the default, or set your own character
 				},
 			},
 		},
 		highlights = {
-			indicator_selected = { fg = "#F5BDE6" },
+			indicator_selected = { fg = "#fdac54" },
 		},
 	},
 }

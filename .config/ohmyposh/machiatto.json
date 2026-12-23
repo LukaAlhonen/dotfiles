@@ -39,7 +39,7 @@
     "os-bg": "p:overlay1",
     "root-fg": "p:base",
     "root-bg": "p:yellow",
-    "path": "p:sky",
+    "path": "p:sapphire",
     "git": "p:lavender",
     "docker": "p:sky",
     "go": "p:mauve",
@@ -122,7 +122,7 @@
           "properties": {
             "fetch_status": true,
             "source": "cli",
-            "branch_icon": "\ue725 ",
+            "branch_icon": " ",
             "cherry_pick_icon": "\ue29b ",
             "commit_icon": "\uf417 ",
             "fetch_stash_count": false,

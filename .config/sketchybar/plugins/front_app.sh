@@ -12,61 +12,64 @@ if [ "$SENDER" = "front_app_switched" ]; then
   LABEL=$INFO
   case "$INFO" in
     "WezTerm")
-      ICON="􁹜 " COLOR=$CAT_BLUE
+      ICON="􁹜 " COLOR=$GH_BLUE
       ;;
     "Steam Helper")
-      ICON="􀛹 " COLOR=$CAT_BLUE LABEL="Steam"
+      ICON="􀛹 " COLOR=$GH_BLUE LABEL="Steam"
       ;;
     "Steam")
-      ICON="􀛹 " COLOR=$CAT_BLUE LABEL="Steam"
+      ICON="􀛹 " COLOR=$GH_BLUE LABEL="Steam"
       ;;
     "Balatro")
-      ICON="􀊵 " COLOR=$CAT_SAPPHIRE
+      ICON="􀊵 " COLOR=$GH_RED
       ;;
     "Zed")
-      ICON="􀋨 " COLOR=$CAT_YELLOW
+      ICON="􀋨 " COLOR=$GH_YELLOW
       ;;
     "Docker Desktop")
-      ICON="􀐟 " COLOR=$CAT_BLUE
+      ICON="􀐟 " COLOR=$GH_BLUE
       ;;
     "Safari")
-      ICON="􀎭 " COLOR=$CAT_MAUVE
+      ICON="􀎭 " COLOR=$GH_BBLUE
       ;;
     "Spotify")
       ICON="􂙩 " COLOR=$CAT_GREEN
       ;;
     "Xcode")
-      ICON="􀙅 " COLOR=$CAT_MAUVE
+      ICON="􀙅 " COLOR=$GH_BBLUE
       ;;
     "Finder")
-      ICON="􀈖 " COLOR=$CAT_MAUVE
+      ICON="􀥯 " COLOR=$GH_BBLUE
       ;;
     "System Settings")
-      ICON="􀍟 " COLOR=$CAT_MAUVE
+      ICON="􀍟 " COLOR=$GH_BBLUE
       ;;
     "ChatGPT")
-      ICON="􀣳" COLOR=$CAT_TEAL
+      ICON="􀣳" COLOR=$GH_TEAL
       ;;
     "Notes")
-      ICON="􀓕" COLOR=$CAT_MAUVE
+      ICON="􀓕" COLOR=$GH_BBLUE
       ;;
     "Pages")
-      ICON="􁚛" COLOR=$CAT_MAUVE
+      ICON="􁚛" COLOR=$GH_BBLUE
       ;;
     "IntelliJ IDEA")
-      ICON="􂊭" COLOR=$CAT_SAPPHIRE
+      ICON="􂊭" COLOR=$GH_BLUE
       ;;
     "Mail")
-      ICON="􀍖" COLOR=$CAT_MAUVE
+      ICON="􀍖" COLOR=$GH_BBLUE
       ;;
     "Zen")
-      ICON="􀨁" COLOR=$CAT_LAVENDER
+      ICON="􀨁" COLOR=$CAT_ORANGE
       ;;
     "Obsidian")
-      ICON="􁞓 " COLOR=$CAT_MAUVE
+      ICON="􁞓 " COLOR=$GH_MAGENTA
+      ;;
+    "Ghostty")
+      ICON="􁊕 " COLOR=$GH_BLUE
       ;;
     *)
-      ICON="􃎺" COLOR=$CAT_PEACH
+      ICON="􃎺 " COLOR=$GH_MAROON
       ;;
   esac
   sketchybar --set "$NAME" label="$LABEL" icon="$ICON" icon.color=$COLOR

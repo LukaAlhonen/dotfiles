@@ -11,8 +11,8 @@ do
   ITEM="audio.device.$INDEX"
 
   if [ "$DEVICE" = "$CURRENT" ]; then
-    sketchybar --set "$ITEM" icon="􀞉" icon.color=$CAT_BLUE
+    sketchybar --set "$ITEM" icon="􀞉" icon.color=$GH_BLUE
   else
-    sketchybar --set "$ITEM" icon="􀞈" icon.color=$CAT_ROSEWATER
+    sketchybar --set "$ITEM" icon="􀞈" icon.color=$GH_FOREGROUND
   fi
 done

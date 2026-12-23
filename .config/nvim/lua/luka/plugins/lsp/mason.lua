@@ -41,6 +41,7 @@ return {
 				"rust_analyzer",
 				"arduino_language_server",
 				"gopls",
+				"zls",
 			},
 		})
 

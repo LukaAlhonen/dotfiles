@@ -1,4 +1,7 @@
 vim.cmd("let g:netrw_liststyle = 3")
+vim.api.nvim_set_hl(0, "FileExplorerHighlight", {
+	fg = "#79c0ff",
+})
 local opt = vim.opt
 -- line numbers
 opt.number = true
@@ -8,16 +11,7 @@ opt.relativenumber = true
 opt.tabstop = 2
 opt.shiftwidth = 2
 opt.expandtab = true
-opt.autoindent = true
-
--- linewrapping
-opt.wrap = false
-
--- search settings
-opt.ignorecase = true
-opt.smartcase = true
-
--- cursor line
+opt.autoindent = true -- linewrapping opt.wrap = false -- search settings opt.ignorecase = true opt.smartcase = true -- cursor line
 opt.cursorline = true
 -- opt.guicursor = "n-v-c:block-Cursor"
 opt.guicursor = "n-v-c:block-Cursor,i:ver25-CursorInsert"
@@ -40,5 +34,3 @@ opt.splitbelow = true -- split horizontal window to the bottom
 
 -- turn off swapfile
 opt.swapfile = false
-
-vim.api.nvim_set_hl(0, "Cursor", { fg = "#1e1e2e", bg = "#f38ba8" })

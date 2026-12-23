@@ -2,8 +2,8 @@
 
 docker=(
   icon="􀐟"
-  icon.color=$CAT_BLUE
-  label.color=$CAT_TEXT
+  icon.color=$GH_BLUE
+  label.color=$GH_FOREGROUND
   label="x"
   label.padding_right=7
   icon.padding_left=7

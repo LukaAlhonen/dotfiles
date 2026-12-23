@@ -10,7 +10,7 @@ source "$CURRENT_DIR/../lib/coreutils-compat.sh"
 source "$CURRENT_DIR/themes.sh"
 
 cd "$1" || exit 1
-RESET="#[fg=${THEME[bwhite]},bg=${THEME[bblack]},nobold,noitalics,nounderscore,nodim]"
+RESET="#[fg=${THEME[white]},bg=${THEME[bblack]},nobold,noitalics,nounderscore,nodim]"
 BRANCH=$(git rev-parse --abbrev-ref HEAD 2>/dev/null)
 STATUS=$(git status --porcelain 2>/dev/null | grep -cE "^(M| M)")
 
@@ -60,23 +60,25 @@ fi
 # Set the status indicator based on the sync mode 􀱇  􀄕  􀣱  􀬱  􀙠
 case "$SYNC_MODE" in
 1)
-  REMOTE_STATUS="$RESET#[bg=${THEME[background]},fg=${THEME[byellow]},bold]#[fg=${THEME[surface0]},bg=${THEME[byellow]}] "
-  REMOTE_END="$RESET#[bg=${THEME[byellow]},fg=${THEME[surface0]}]"
+  REMOTE_STATUS="$RESET#[bg=${THEME[background]},fg=${THEME[borange]},bold]#[fg=${THEME[bblack]},bg=${THEME[borange]}] "
+  REMOTE_END="$RESET#[bg=${THEME[borange]},fg=${THEME[bblack]}]"
   ;;
 2)
-  REMOTE_STATUS="$RESET#[bg=${THEME[background]},fg=${THEME[bred]},bold]#[fg=${THEME[surface0]},bg=${THEME[bred]}] 􀄕 "
-  REMOTE_END="$RESET#[bg=${THEME[bred]},fg=${THEME[surface0]}]"
+  REMOTE_STATUS="$RESET#[bg=${THEME[background]},fg=${THEME[red]},bold]#[fg=${THEME[bblack]},bg=${THEME[red]}] "
+  REMOTE_END="$RESET#[bg=${THEME[red]},fg=${THEME[bblack]}]"
   ;;
 3)
-  REMOTE_STATUS="$RESET#[bg=${THEME[background]},fg=${THEME[bmagenta]},bold]#[fg=${THEME[surface0]},bg=${THEME[bmagenta]}] 􀱇 "
-  REMOTE_END="$RESET#[bg=${THEME[bmagenta]},fg=${THEME[surface0]}]"
+  REMOTE_STATUS="$RESET#[bg=${THEME[background]},fg=${THEME[magenta]},bold]#[fg=${THEME[bblack]},bg=${THEME[magenta]}] "
+  REMOTE_END="$RESET#[bg=${THEME[magenta]},fg=${THEME[bblack]}]"
   ;;
 *)
-  REMOTE_STATUS="$RESET#[bg=${THEME[background]},fg=${THEME[green]},bold]#[fg=${THEME[surface0]},bg=${THEME[green]}] "
-  REMOTE_END="$RESET#[bg=${THEME[bgreen]},fg=${THEME[surface0]}]"
+  REMOTE_STATUS="$RESET#[bg=${THEME[background]},fg=${THEME[green]},bold]#[fg=${THEME[bblack]},bg=${THEME[green]}] "
+  REMOTE_END="$RESET#[bg=${THEME[green]},fg=${THEME[bblack]}]"
   ;;
 esac
 
 if [[ -n $BRANCH ]]; then
   echo "$REMOTE_STATUS $BRANCH $REMOTE_END"
+else
+  echo "$RESET#[bg=${THEME[background]},fg=${THEME[bblack]},bold]"
 fi

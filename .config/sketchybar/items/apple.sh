@@ -1,12 +1,13 @@
 #!/bin/sh
 
 POPUP_OFF="sketchybar --set apple.logo popup.drawing=off"
-POPUP_CLICK_SCRIPT="sketchybar --set \$NAME popup.drawing=toggle --set \$NAME popup.topmost=on --set \$NAME popup.background.drawing=on --set \$NAME popup.background.color=$CAT_SURFACE0 --set \$NAME popup.background.border_color=$CAT_SURFACE1 --set \$NAME popup.background.border_width=2 --set \$NAME popup.background.corner_radius=5 --set \$NAME popup.y_offset=5"
+POPUP_CLICK_SCRIPT="sketchybar --set \$NAME popup.drawing=toggle --set \$NAME popup.topmost=on --set \$NAME popup.background.drawing=on --set \$NAME popup.background.color=$GH_BBLACK --set \$NAME popup.background.border_color=$GH_DGRAY --set \$NAME popup.background.border_width=2 --set \$NAME popup.background.corner_radius=5 --set \$NAME popup.y_offset=5"
 
 apple_logo=(
   background.height=25
   icon="􀣺 "
-  icon.color=$CAT_TEXT
+  icon.font.size=17
+  icon.color=$GH_FOREGROUND
   icon.y_offset=1
   icon.padding_right=7
   icon.padding_left=7
@@ -17,7 +18,7 @@ apple_logo=(
 
 apple_prefs=(
   icon="􀍟 "
-  icon.color=$CAT_ROSEWATER
+  icon.color=$GH_BBLUE
   icon.y_offset=1
   label="Preferences"
   click_script="open -a 'System Preferences'; $POPUP_OFF"
@@ -25,7 +26,7 @@ apple_prefs=(
 
 apple_activity=(
   icon="􀧓 "
-  icon.color=$CAT_BLUE
+  icon.color=$GH_BLUE
   icon.y_offset=1
   label="Activity"
   click_script="open -a 'Activity Monitor'; $POPUP_OFF"
@@ -33,7 +34,7 @@ apple_activity=(
 
 apple_lock=(
   icon="􀎡"
-  icon.color=$CAT_GREEN
+  icon.color=$GH_GREEN
   icon.y_offset=1
   label="Lock Screen"
   click_script="pmset displaysleepnow; $POPUP_OFF"
@@ -41,7 +42,7 @@ apple_lock=(
 
 apple_shutdown=(
   icon="􀀲 "
-  icon.color=$CAT_RED
+  icon.color=$GH_RED
   icon.y_offset=1
   label="Shut Down"
   click_script="osascript -e 'tell app \"System Events\" to shut down'"
@@ -49,7 +50,7 @@ apple_shutdown=(
 
 apple_reboot=(
   icon="􀅉 "
-  icon.color=$CAT_YELLOW
+  icon.color=$GH_BYELLOW
   icon.y_offset=1
   label="Reboot"
   click_script="osascript -e 'tell app \"System Events\" to restart'"

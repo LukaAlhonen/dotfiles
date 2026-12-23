@@ -1,7 +1,7 @@
 #!/bin/sh
 
 POPUP_OFF="sketchybar --set apple.logo popup.drawing=off"
-POPUP_CLICK_SCRIPT="sketchybar --set \$NAME popup.drawing=toggle --set \$NAME popup.topmost=on --set \$NAME popup.background.drawing=on --set \$NAME popup.background.color=$BLACK2 --set \$NAME popup.background.border_color=$BORDER_COLOR --set \$NAME popup.background.border_width=1 --set \$NAME popup.background.corner_radius=5"
+POPUP_CLICK_SCRIPT="sketchybar --set \$NAME popup.drawing=toggle --set \$NAME popup.topmost=on --set \$NAME popup.background.drawing=on --set \$NAME popup.background.color=$GH_BBLACK --set \$NAME popup.background.border_color=$GH_DGRAY --set \$NAME popup.background.border_width=1 --set \$NAME popup.background.corner_radius=5"
 
 volume_icon=(
   script="$PLUGIN_DIR/volume.sh"
@@ -20,10 +20,10 @@ volume_slider=(
   icon.drawing=off
   slider.background.height=5
   slider.background.corner_radius=3
-  slider.background.color=$CAT_BASE
+  slider.background.color=$GH_BACKGROUND
   slider.knob="􀀁"
   slider.knob.drawing=on
-  slider.knob.color=$CAT_ROSEWATER
+  slider.knob.color=$GH_WHITE
   slider.width=200
   padding_right=15
   padding_left=15

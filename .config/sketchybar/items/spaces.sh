@@ -1,6 +1,5 @@
 #!/bin/sh
 
-# SPACE_ICONS=("􃎺" "􃎺" "􃎺" "􃎺" "􃎺" "􃎺" "􃎺" "􃎺" "􃎺" "􃎺")
 SPACE_LABELS=("1" "2" "3" "4" "5" "6" "7" "8" "9" "10")
 for i in "${!SPACE_LABELS[@]}"
 do
@@ -23,8 +22,8 @@ spaces_bracket=(
     background.corner_radius=5
     background.height=25
     background.border_width=2
-    background.color=$CAT_SURFACE0
-    background.border_color=$CAT_SURFACE1
+    background.color=$GH_BBLACK
+    background.border_color=$GH_DGRAY
 )
 
 sketchybar --add bracket spaces_bracket \

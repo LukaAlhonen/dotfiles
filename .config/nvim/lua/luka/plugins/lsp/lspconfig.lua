@@ -195,6 +195,11 @@ return {
 						},
 					})
 				end,
+				["zls"] = function()
+					lspconfig.zls.setup({
+						capabilities,
+					})
+				end,
 			},
 		})
 	end,

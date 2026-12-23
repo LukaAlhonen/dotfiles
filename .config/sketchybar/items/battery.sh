@@ -3,10 +3,10 @@
 battery=(
   update_freq=120
   script="$PLUGIN_DIR/battery.sh"
-  icon.color=$CAT_TEXT
+  icon.color=$GH_FOREGROUND
   icon.padding_left=0
   label.padding_right=7
-  label.color=$CAT_TEXT
+  label.color=$GH_FOREGROUND
   label.y_offset=1
   icon.y_offset=1
 )

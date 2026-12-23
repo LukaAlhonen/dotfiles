@@ -5,13 +5,13 @@ WIDTH=100
 volume_change() {
   source "$HOME/.config/sketchybar/colors.sh"
   case "$INFO" in
-    [6-9][0-9]|100) COLOR=$CAT_BLUE
+    [6-9][0-9]|100) COLOR=$GH_BBLUE
     ;;
-    [3-5][0-9]) COLOR=$CAT_BLUE
+    [3-5][0-9]) COLOR=$GH_MAGENTA
     ;;
-    [1-9]|[1-2][0-9]) COLOR=$CAT_YELLOW
+    [1-9]|[1-2][0-9]) COLOR=$GH_BYELLOW
     ;;
-    *) COLOR=$CAT_RED
+    *) COLOR=$GH_RED
   esac
   sketchybar --set $NAME slider.percentage=$INFO slider.highlight_color=$COLOR
 }

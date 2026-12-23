@@ -8,19 +8,21 @@ sketchybar --bar \
   position=top \
   height=32 \
   blur_radius=0 \
-  color=$CAT_MANTLE \
+  color=$GH_BAR_COLOR \
   topmost=off \
   padding_left=8 \
   padding_right=8 \
   notch_width=188 \
   display=main
 
+# icon.font="JetBrainsMono Nerd Font Mono:Bold:17.0"
+# label.font="JetBrainsMono Nerd Font Mono:Bold:14.0"
 # Defaults
 default=(
   padding_left=5
   padding_right=5
-  icon.font="JetBrainsMono Nerd Font Mono:Bold:17.0"
-  label.font="JetBrainsMono Nerd Font Mono:Bold:14.0"
+  icon.font="SF Pro Display:Bold:14.0"
+  label.font="SF Pro Display:Bold:14.0"
   icon.color=$WHITE
   label.color=$WHITE
   icon.padding_left=4
@@ -31,6 +33,7 @@ default=(
 sketchybar --default "${default[@]}"
 
 sketchybar --add event audio_output_changed
+sketchybar --add event aerospace_workspace_change
 
 # Left
 source "$ITEM_DIR/apple.sh"
@@ -50,8 +53,8 @@ source "$ITEM_DIR/spotify.sh"
 right_bracket=(
   background.drawing=on
   background.border_width=2
-  background.color=$CAT_SURFACE0
-  background.border_color=$CAT_SURFACE1
+  background.color=$GH_BBLACK
+  background.border_color=$GH_DGRAY
   background.corner_radius=5
   background.height=25
 )

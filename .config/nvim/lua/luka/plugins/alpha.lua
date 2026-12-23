@@ -6,10 +6,10 @@ return {
 		local dashboard = require("alpha.themes.dashboard")
 
 		-- Greeter colors
-		vim.api.nvim_set_hl(0, "AlphaHeader", { fg = "#C6A0F6", bold = true }) -- header
-		vim.api.nvim_set_hl(0, "AlphaShortcut", { fg = "#F5BDE6", bold = true }) -- command
-		vim.api.nvim_set_hl(0, "AlphaButtons", { fg = "#F4DBD6" }) -- description
-		vim.api.nvim_set_hl(0, "AlphaIcon", { fg = "#8AADF4" }) -- icon
+		vim.api.nvim_set_hl(0, "AlphaHeader", { fg = "#58a6ff", bold = true }) -- header
+		vim.api.nvim_set_hl(0, "AlphaShortcut", { fg = "#fdac54", bold = true }) -- command
+		vim.api.nvim_set_hl(0, "AlphaButtons", { fg = "#c9d1d9" }) -- description
+		vim.api.nvim_set_hl(0, "AlphaIcon", { fg = "#79c0ff" }) -- icon
 
 		-- Set header
 		dashboard.section.header.val = {

@@ -12,28 +12,28 @@ fi
 case "${PERCENTAGE}" in
   9[0-9]|100)
     ICON="􀛨"
-    COLOR=$CAT_GREEN
+    COLOR=$GH_GREEN
   ;;
   [6-8][0-9])
     ICON="􀺸"
-    COLOR=$CAT_GREEN
+    COLOR=$GH_GREEN
   ;;
   [3-5][0-9])
     ICON="􀺶"
-    COLOR=$CAT_GREEN
+    COLOR=$GH_GREEN
   ;;
   [1-2][0-9])
     ICON="􀛩"
-    COLOR=$CAT_YELLOW
+    COLOR=$GH_ORANGE
   ;;
   *)
     ICON="􀛪"
-    COLOR=$CAT_RED
+    COLOR=$GH_RED
 esac
 
 if [[ "$CHARGING" != "" ]]; then
   ICON="􀢋"
-  COLOR=$CAT_GREEN
+  COLOR=$GH_GREEN
 fi
 
 # The item invoking this script (name $NAME) will get its icon and label

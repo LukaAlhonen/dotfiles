@@ -3,8 +3,8 @@
 weather=(
     # icon=􀇔
     icon="􀇕"
-    icon.color=$CAT_YELLOW
-    label.color=$CAT_TEXT
+    icon.color=$GH_BYELLOW
+    label.color=$GH_FOREGROUND
     label.padding_right=7
     icon.padding_left=7
 
@@ -12,8 +12,8 @@ weather=(
     icon.y_offset=1
     background.drawing=on
     background.border_width=2
-    background.color=$CAT_SURFACE0
-    background.border_color=$CAT_SURFACE1
+    background.color=$GH_BBLACK
+    background.border_color=$GH_DGRAY
     background.corner_radius=5
     background.height=25
     update_freq=1800
