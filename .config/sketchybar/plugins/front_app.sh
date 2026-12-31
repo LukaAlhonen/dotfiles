@@ -60,7 +60,7 @@ if [ "$SENDER" = "front_app_switched" ]; then
       ICON="􀍖" COLOR=$GH_BBLUE
       ;;
     "Zen")
-      ICON="􀨁" COLOR=$CAT_ORANGE
+      ICON="􀨁" COLOR=$GH_ORANGE
       ;;
     "Obsidian")
       ICON="􁞓 " COLOR=$GH_MAGENTA
